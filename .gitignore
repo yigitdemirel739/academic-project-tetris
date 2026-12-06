@@ -1,0 +1,9 @@
+target/
+.DS_Store
+*.class
+*.ser
+__MACOSX/
+.idea/
+*.iml
+.vscode/
+*.log
